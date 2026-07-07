@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Ignore application properties
+# as there is open ai key in it so simply doing this..
+src/main/resources/application.properties
