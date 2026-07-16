@@ -43,7 +43,7 @@ public class GroqController {
       //  this.chatClient=ChatClient.create(chatModel);
     //}
 
-    //chatclient builder
+    //ChatClient builder
     public GroqController(ChatClient.Builder builder)
     {
         this.chatClient=builder.build();
